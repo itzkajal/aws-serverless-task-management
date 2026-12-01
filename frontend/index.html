@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AWS Task Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Task Manager</h1>
+            <p>Serverless 3-Tier Application on AWS</p>
+        </header>
+
+        <div class="task-form">
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter your task..."
+                maxlength="200"
+            >
+
+            <button id="addButton">Add Task</button>
+        </div>
+
+        <div class="task-header">
+            <h2>My Tasks</h2>
+            <button id="refreshButton" class="refresh">
+                Refresh
+            </button>
+        </div>
+
+        <div id="taskList">
+            Loading tasks...
+        </div>
+
+        <p id="message"></p>
+
+        <footer>
+            <p>Powered by AWS Lambda, API Gateway & DynamoDB</p>
+        </footer>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
