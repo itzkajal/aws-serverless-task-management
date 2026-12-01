@@ -39,11 +39,14 @@ lambda-3tier-app/
 ├── frontend/
 
 │   ├── index.html
+
 │   ├── style.css
+
 │   └── app.js
 
 └── backend/
-    └── lambda_function.py
+
+|   └── lambda_function.py
 
 
 - Deployment
