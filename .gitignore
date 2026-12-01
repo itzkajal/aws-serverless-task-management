@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+
+__pycache__/
+*.pyc
+
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+
+.aws/
+credentials
