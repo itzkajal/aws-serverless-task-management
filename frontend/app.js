@@ -1,6 +1,6 @@
 
 // API GATEWAY URL
-const API_URL = "https://5m1oax0lx2.execute-api.eu-central-1.amazonaws.com";
+const API_URL = "Your_Invoke_Url";
 
 
 // DISPLAY MESSAGE
