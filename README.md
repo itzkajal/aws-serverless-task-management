@@ -35,10 +35,13 @@ User → Amazon S3 → API Gateway → AWS Lambda → Amazon DynamoDB
 - Project Structure
 
 lambda-3tier-app/
+
 ├── frontend/
+
 │   ├── index.html
 │   ├── style.css
 │   └── app.js
+
 └── backend/
     └── lambda_function.py
 
